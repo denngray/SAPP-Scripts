@@ -1,7 +1,7 @@
 -- SAPP Anti-Aimbot Heuristic & Score Monitor
 -- Place in: sapp\lua\anti_aimbot.lua
 -- Add to sapp\init.txt: lua_load anti_aimbot
--- By: Ro@dhog (C) Dec, 2026 Iambot detection for Halo Combat evolved and Custom Edition 
+-- By: Ro@dhog (C) Dec, 2026 aimbot detection for Halo Combat evolved and Custom Edition 
 api_version = "1.12.0.0"
 
 -- Configuration
