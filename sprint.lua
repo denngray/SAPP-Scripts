@@ -2,7 +2,7 @@
 api_version = "1.12.0.0"
 -- By: Ro@dhog (C) Dec-2026 Works with Halo Combat Evolved or Custom Edition
 -- Configuration
-local SPRINT_SPEED = 1.7       -- Normal movement speed is 1.0
+local SPRINT_SPEED = 1.5       -- Normal movement speed is 1.0
 local NORMAL_SPEED = 1.0
 local DOUBLE_TAP_WINDOW = 0.35  -- Max seconds between 'W' presses to sprint
 local STAMINA_MAX = 200         -- Max stamina points
