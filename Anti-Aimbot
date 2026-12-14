@@ -6,7 +6,7 @@ api_version = "1.12.0.0"
 
 -- Configuration
 local AIMBOT_SCORE_THRESHOLD = 15  -- SAPP internal aimbot suspicion threshold (lower = stricter)
-local BAN_TIME = 0                 -- 0 = permanent, or set minutes (e.g., 1440 for 24h)
+local BAN_TIME = 1440                 -- 0 = permanent, or set minutes (e.g., 1440 for 24h)
 local SNAP_ANGLE_THRESHOLD = 2.6   -- Radians (~150 degrees) snapped in a single tick before a kill
 local CHECK_INTERVAL_MS = 1000     -- How often to poll SAPP's internal aimbot score
 
