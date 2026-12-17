@@ -1,5 +1,6 @@
 api_version = "1.12.0.0"
--- By: Ro@dhog aka Outlaw aka Mr. EH
+-- Works with Halo PC/CE
+-- By: Ro@dhog, Discord = roadhog11  github = github.com/denngray
 -- Headshot Damage Modifier
 -- 1.00 = normal damage
 -- 0.75 = 75% damage
