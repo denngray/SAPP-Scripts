@@ -1,5 +1,6 @@
 api_version = "1.12.0.0"
--- By: Ro@dhog (C) Dec 2026 for Halo Combat Evolved and Custom Edition
+-- By: Ro@dhog (C) Dec-2026 Works with Halo Combat Evolved or Custom Edition
+-- Discord = roadhog11  Github = github.com/denngray
 -- Headshot & Body Shot Damage Modifiers
 -- 1.00 = normal damage
 -- 0.75 = 75% damage
