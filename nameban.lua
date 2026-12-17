@@ -1,6 +1,7 @@
 -- SAPP Name Ban Script for Halo PC / Custom Edition
 -- API Version: 1.10.0.0
--- By: Ro@dhog (C) Dec,2026 Will work on Halo Combat Evolved or Custom Edition
+-- By: Ro@dhog (C) Dec-2026 Works with Halo Combat Evolved or Custom Edition
+-- Discord = roadhog11  Github = github.com/denngray
 
 api_version = "1.10.0.0"
 
