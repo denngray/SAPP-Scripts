@@ -1,5 +1,6 @@
 api_version = "1.12.0.0"
--- anti teamshoot - By: Ro@dhog (C) Dec 2026 works with sapp halo Combat Evolved and Custom Edition
+-- By: Ro@dhog (C) Dec-2026 Works with Halo Combat Evolved or Custom Edition
+-- Discord = roadhog11  Github = github.com/denngray
 -- Configuration
 local CONFIG = {
     max_strikes = 5,            -- Number of friendly-fire hits before kicking
