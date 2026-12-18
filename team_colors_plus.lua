@@ -1,9 +1,9 @@
 -- ============================================================
 -- team_colors_plus.lua
 -- Halo: Combat Evolved - SAPP Lua script
--- Original script by Chalwk, Custom add ons by: Ro@dhog
+-- Original script by: Chalwk, Custom add ons by: Ro@dhog
 -- Based on the sig-scan / player-struct color method from
--- customteamcolors.lua. Adds:
+-- Chalwks customteamcolors.lua. Adds:
 --   * Custom default colors for the red and blue teams
 --   * Per-player color choice in team games (/color)
 --   * Admin override (/setcolor)
