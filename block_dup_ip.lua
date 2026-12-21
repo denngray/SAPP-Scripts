@@ -1,6 +1,7 @@
 api_version = "1.12.0.0"
 
 -- By: Ro@dhog (C) Dec 2026 for Halo Combat Evolved and Custom Edition
+-- Discord = roadhog11  Github = github.com/denngray
 
 local PROTECTED_IPS = {
     ["192.168.0.1"] = true
